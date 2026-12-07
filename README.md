@@ -1,4 +1,4 @@
-# 👋 @ElKASec
+# 👋 @0xElKore
 
 Former full-stack web developer (DWWM certified), retraining in cybersecurity. Currently in year 3 (B3) at Otéria Cyber School, targeting the RNCP title **Expert en Cybersécurité**.
 
